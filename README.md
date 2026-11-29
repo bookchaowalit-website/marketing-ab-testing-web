@@ -4,7 +4,7 @@ A local A/B experiment bench: three seed variants with traffic weights, a weight
 manual "Add conversion" button per variant and a readout (exposures, conversions, overall rate, current lead). State is
 kept in this browser's `localStorage`. It is a simulator, not an experiment platform.
 
-Live: https://ab-testing.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://ab-testing.bookchaowalit.com (Vercel Git deploy: a push to `main` starts a deploy; see `PRODUCT.md`).
 
 ## What it does not do
 
